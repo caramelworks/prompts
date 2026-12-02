@@ -1,0 +1,9 @@
+{
+  "name": "caramel/prompts",
+  "version": "0.1.0",
+  "description": "Beautiful CLI prompts for Caramel applications (port of Laravel Prompts)",
+  "require": {},
+  "providers": ["caramel::prompts::PromptsServiceProvider"],
+  "config": "config.hpp",
+  "migrations": []
+}
